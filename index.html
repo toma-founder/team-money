@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TEAM MONEY</title>
+<meta name="theme-color" content="#0f7b5f">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon.svg">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="app-header">
+  <div class="app-title">TEAM MONEY</div>
+  <div id="season-label" class="season-label"></div>
+  <div class="mode-switch" role="tablist">
+    <button id="mode-member-btn" class="mode-btn active" type="button">部員</button>
+    <button id="mode-admin-btn" class="mode-btn" type="button">管理者</button>
+  </div>
+  <div id="demo-badge" class="demo-badge" hidden>お試しモード（この端末の中だけ保存）</div>
+</header>
+
+<main id="app" class="app-main">
+  <p class="loading">読み込み中…</p>
+</main>
+
+<nav id="tabbar" class="tabbar"></nav>
+
+<script src="./config.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
